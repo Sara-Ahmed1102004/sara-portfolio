@@ -326,3 +326,25 @@ section[id] { scroll-margin-top: 70px; }
 .card + .card.soon { margin-top: 18px; }
 
 #projects .card + .card { margin-top: 18px; }
+
+/* ===== contact buttons ===== */
+#contact { text-align: center; }
+
+#contact .btn {
+    display: inline-block;
+    min-width: 140px;
+    margin: 8px;
+    padding: 12px 24px;
+    border-radius: 30px;
+}
+
+#contact .btn:not(.primary) {
+    border: 2px solid #ff4fa3;
+    color: #ff7ac0;
+    background: transparent;
+}
+
+#contact .btn:not(.primary):hover {
+    background: #d9468f;
+    color: white;
+}
